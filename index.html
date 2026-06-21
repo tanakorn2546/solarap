@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <title>ส่วนประกอบแผงโซล่าเซลล์</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            background-color: #f8fafc;
+            color: #334155;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .title {
+            font-size: 28pt;
+            color: #0f172a;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .subtitle {
+            font-size: 14pt;
+            color: #64748b;
+        }
+        .divider {
+            height: 4px;
+            background-color: #0ea5e9;
+            width: 80px;
+            margin: 20px auto;
+            border-radius: 2px;
+        }
+        .component {
+            margin-bottom: 25px;
+            padding: 15px;
+            background-color: #f1f5f9;
+            border-left: 5px solid #0284c7;
+            border-radius: 0 8px 8px 0;
+        }
+        .c-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .c-num {
+            background-color: #0284c7;
+            color: white;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 12pt;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        .c-name {
+            font-weight: bold;
+            color: #0369a1;
+            font-size: 14pt;
+        }
+        .desc {
+            padding-left: 45px;
+            color: #475569;
+            font-size: 11.5pt;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="title">ส่วนประกอบแผงโซล่าเซลล์</div>
+            <div class="subtitle">(Solar Panel Structure & Components)</div>
+            <div class="divider"></div>
+        </div>
+        
+        <div class="component">
+            <div class="c-header">
+                <span class="c-num">1</span>
+                <span class="c-name">Aluminum Frame (กรอบอลูมิเนียม)</span>
+            </div>
+            <div class="desc">โครงสร้างภายนอกที่เพิ่มความแข็งแรงทนทาน ป้องกันการกระแทก และช่วยให้ติดตั้งกับโครงหลังคาได้ง่าย</div>
+        </div>
+        
+        <div class="component">
+            <div class="c-header">
+                <span class="c-num">2</span>
+                <span class="c-name">Tempered Glass (กระจกนิรภัย)</span>
+            </div>
+            <div class="desc">ชั้นปกป้องเซลล์แสงอาทิตย์ด้านบนสุด ออกแบบมาให้ยอมให้แสงผ่านได้ดี ทนต่อพายุลูกเห็บและแรงดันลมสูงๆ</div>
+        </div>
+        
+        <div class="component">
+            <div class="c-header">
+                <span class="c-num">3</span>
+                <span class="c-name">Upper Encapsulant (ฟิล์ม EVA ชั้นบน)</span>
+            </div>
+            <div class="desc">วัสดุประสานแบบใส ทำหน้าที่ยึดเกาะกระจกกับแผ่นเซลล์โซล่า และช่วยป้องกันความชื้นเข้าสู่ระบบ</div>
+        </div>
+        
+        <div class="component">
+            <div class="c-header">
+                <span class="c-num">4</span>
+                <span class="c-name">Photovoltaic Cells (เซลล์แสงอาทิตย์)</span>
+            </div>
+            <div class="desc">หัวใจหลักของระบบ ทำหน้าที่เปลี่ยนพลังงานแสงอาทิตย์ให้เป็นพลังงานไฟฟ้ากระแสตรง (DC) </div>
+        </div>
+        
+        <div class="component">
+            <div class="c-header">
+                <span class="c-num">5</span>
+                <span class="c-name">Lower Encapsulant (ฟิล์ม EVA ชั้นล่าง)</span>
+            </div>
+            <div class="desc">ชั้นประสานด้านล่าง ช่วยห่อหุ้มเซลล์โซล่าให้มิดชิด ป้องกันความชื้นและลดแรงกระแทกจากด้านหลัง</div>
+        </div>
+        
+        <div class="component">
+            <div class="c-header">
+                <span class="c-num">6</span>
+                <span class="c-name">Polymer Backsheet (แผ่นฟิล์มด้านหลัง)</span>
+            </div>
+            <div class="desc">แผ่นฉนวนปิดหลังแผง ป้องกันน้ำ ฝุ่น รอยขีดข่วน และทนต่อรังสี UV จากสภาพแวดล้อมภายนอก</div>
+        </div>
+        
+        <div class="component">
+            <div class="c-header">
+                <span class="c-num">7</span>
+                <span class="c-name">Junction Box (กล่องพักสายไฟ)</span>
+            </div>
+            <div class="desc">จุดรวบรวมกระแสไฟฟ้าที่ได้จากแผง ภายในมี Diode ป้องกันไฟย้อนกลับ และเชื่อมต่อกับสายไฟเพื่อนำกระแสไปใช้งาน</div>
+        </div>
+    </div>
+</body>
+</html>
